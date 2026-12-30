@@ -1,0 +1,106 @@
+body {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+     background-color: #f3e6d8;
+     margin: 0;
+     padding: 30px;
+     color:rgb(95, 87, 78);
+}
+
+.recipe {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 650px;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 0px solid #fffefe;
+    border-radius: 20px;
+    box-sizing: border-box;
+    
+   
+   
+}
+.recipe img {
+   width: 100%;
+   height: auto;
+   position: center;
+   border-radius: 20px;
+}
+h1 {
+    
+    font-family: 'Young Serif', serif;
+    color: black;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+h4 {
+    color:#7b284f;
+    font-size: 18px;
+}
+.Prepration-time {
+    background-color: #fff5fa;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    ul li::marker {
+        color: #7b284f;
+        
+    }
+    
+}
+.ingred {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+   
+}
+
+
+.instruct {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+h2 {
+    font-family: 'Young Serif', serif;
+    font-weight: normal;
+    color: #854632;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    
+}
+td {
+    padding: 10px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+    
+}
+td:last-child {
+    color: #854632;
+    font-weight: bold;
+}
+ ol  {
+    padding-left: 20px;
+   
+  
+    
+    
+}
+ul {
+    padding-left: 20px;
+}
+    
+
+li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    
+}
+ol li::marker {
+    color: #854632;
+    font-weight: bold;
+    
+}
+ul li::marker {
+    color: #854632;
+}
